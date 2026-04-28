@@ -1,0 +1,9 @@
+{
+  "name": "practical_20_multiport",
+  "version": "1.0.0",
+  "scripts": {
+    "start:micro": "MICRO_PORT=4000 node microservice.js",
+    "start:app": "APP_PORT=5000 node express_app.js"
+  },
+  "dependencies": { "express": "^4.18.2" }
+}

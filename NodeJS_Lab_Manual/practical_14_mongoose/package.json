@@ -1,0 +1,11 @@
+{
+  "name": "practical_14_mongoose",
+  "version": "1.0.0",
+  "description": "Mongoose ODM with Express",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3"
+  }
+}

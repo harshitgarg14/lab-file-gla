@@ -1,0 +1,13 @@
+{
+  "name": "practical_19_security",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "xss-clean": "^0.1.4",
+    "helmet": "^7.0.0",
+    "mongoose": "^7.6.3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "practical_16_session_auth",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "bcrypt": "^5.1.1",
+    "mongoose": "^7.6.3"
+  }
+}
